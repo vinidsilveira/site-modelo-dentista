@@ -1,0 +1,21 @@
+# Dependências
+node_modules/
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Arquivos IA
+.claude/
+CLAUDE.md
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
